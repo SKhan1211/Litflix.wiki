@@ -28,21 +28,7 @@
 | `created_at      | datetime      | not null                   |
 | `updated_at`     | datetime      | not null                   |
 
-## `TV Shows`
-| Column Name        | Data type     | Details                    |
-| -------------------|:-------------:| --------------------------:|
-| `id`               | integer       | not null, primary key      |
-| `title`            | string        | not null, indexed          |
-| `description`      | string        | not null                   |
-| `year`             | integer       | not null                   |
-| `num_of_seasons`   | string        | not null                   |
-| `audience_rating`  | string        | not null                   |
-| `tv_rating`        | string        | not null                   |
-| `creators`         | string        | not null                   |
-| `created_at`       | datetime      | not null                   |
-| `updated_at`       | datetime      | not null                   |
-
-## `List`
+## `Lists`
 | Column Name        | Data type     | Details                    |
 | -------------------|:-------------:| --------------------------:|
 | `id`               | integer       | not null, primary key      |
@@ -50,3 +36,11 @@
 | `user_id`          | integer       | not null, foreign key      |
 * `user_id` references `users` table
 
+## `List_item` (Joins table)
+| Column Name        | Data type     | Details                    |
+| -------------------|:-------------:| --------------------------:|
+| `id`               | integer       | not null, primary key      | 
+| `list_id`          | integer       | not null, foreign key      |
+| `movies_id`        | integer       | not null, foreign key      |
+* `list_id` references `Lists` table
+* `movies_id` references `Movies` table
