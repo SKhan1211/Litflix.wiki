@@ -20,8 +20,7 @@
 | `title`          | string        | not null, indexed          |
 | `description`    | string        | not null                   |
 | `year`           | integer       | not null                   |
-| `length`         | string        | not null                   |
-| `audience_rating`| string        | not null                   |
+| `length`         | string        | not null                   |                   
 | `MPAA_rating`    | string        | not null                   |
 | `starring_actors`| string        | not null                   |
 | `genres`         | string        | not null                   |
