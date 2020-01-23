@@ -74,18 +74,15 @@
   lists: {
     1: {
       id: 1,
-      title: "Rainy Days In",
       userId: 1
     }
     2: {
       id: 2,
-      title: "For Kelly's Holiday Party",
-      userId: 1
+      userId: 2
     }
     3: {
       id: 3,
-      title: "To show the BF",
-      userId: 2
+      userId: 3
     }
   },
   listItems: {
@@ -97,11 +94,11 @@
     2: {
       id: 2,
       listId: 1,
-      movieId: 16
+      movieId: 8
     },
     3: {
-      id: 2,
-      listId: 1,
+      id: 3,
+      listId: 2,
       movieId: 54
     }
   },
@@ -114,8 +111,8 @@
   session: {
     currentUser: {
       id: 1,
-      username: "skittlydoo",
-      email: "iloveskittles@email.com"
+      username: "movie_lover404",
+      email: "ilovemovies@email.com"
     }
   }
 }
