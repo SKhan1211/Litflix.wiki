@@ -12,7 +12,7 @@
         videoUrl: "video.mp4",
         length: "3h 29m",
         starring_actors: Robert De Niro, Al Pacino,
-        genres: Dramas, Crime Dramas
+        genres: Dramas
       },
       2: {
         id: 2
@@ -42,32 +42,32 @@
     genres: {
       1: {
         id: 1,
-        name: "romance"
+        name: "Action & Adventures"
       },
       2: {
         id: 2,
-        name: "thriller"
+        name: "Dramas"
       },
       3: {
         id: 3,
-        name: "comedy"
+        name: "Comedy"
       }
     },
     movieGenres: {
       1: {
         id: 1,
-        movieId: 3,
-        genreId: 1
+        movieId: 1,
+        genreId: 2
       },
       2: {
         id: 2,
-        movieId: 3,
-        genreId: 2
+        movieId: 2,
+        genreId: 1
       },
       3: {
         id: 3,
-        movieId: 1,
-        genreId: 3
+        movieId: 3,
+        genreId: 1
       }
     }
   },
