@@ -5,3 +5,4 @@ Welcome to the Litflix wiki!
 
 * [MVP List](https://github.com/SKhan1211/Netflix-Clone/wiki/MVP-List)
 * [Schema](https://github.com/SKhan1211/Netflix-Clone/wiki/Schema)
+* [Sample State](https://github.com/SKhan1211/Netflix-Clone/wiki/Sample-State)
