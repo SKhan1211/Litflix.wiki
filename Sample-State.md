@@ -11,7 +11,7 @@
         imageUrl: "url.png",
         videoUrl: "video.mp4",
         length: "3h 29m",
-        starring_actors: Robert De Niro, Al Pacino,
+        starringActors: Robert De Niro, Al Pacino,
         genres: Dramas
       },
       2: {
@@ -23,7 +23,7 @@
         imageUrl: "url.png",
         videoUrl: "video.mp4",
         length: "2h 8m",
-        starring_actors: Ryan Reynolds, Mélanie Laurent
+        starringActors: Ryan Reynolds, Mélanie Laurent
         genres: Action & Adventure
       },
       3: {
@@ -35,7 +35,7 @@
         imageUrl: "url.png",
         videoUrl: "video.mp4",
         length: "1h 56m",
-        starring_actors: Shameik Moore, Jake Johnson
+        starringActors: Shameik Moore, Jake Johnson
         genres: Action & Adventure
       }
     },
