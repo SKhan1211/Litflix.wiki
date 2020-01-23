@@ -106,7 +106,7 @@
     loading: true/false
   },
   errors: {
-    session: ["Invalid username or password"]
+    login: ["Invalid username or password"]
   },
   session: { currentUserId: 3 }
   }
