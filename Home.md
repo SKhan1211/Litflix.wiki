@@ -2,4 +2,5 @@ Welcome to the Litflix wiki!
 
 # Litflix Design Documents
 [Litflix Live](https://github.com/SKhan1211/Netflix-Clone/wiki/Home)
-*[MVP List](https://github.com/SKhan1211/Netflix-Clone/wiki/MVP-List)
+
+* [MVP List](https://github.com/SKhan1211/Netflix-Clone/wiki/MVP-List)
