@@ -108,11 +108,6 @@
   errors: {
     session: ["Invalid username or password"]
   },
-  session: {
-    currentUser: {
-      id: 1,
-      username: "movie_lover404",
-      email: "ilovemovies@email.com"
-    }
+  session: { currentUserId: 3 }
   }
 }
