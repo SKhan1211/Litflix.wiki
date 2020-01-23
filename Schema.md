@@ -21,7 +21,7 @@
 | `description`    | string        | not null                   |
 | `year`           | integer       | not null                   |
 | `length`         | string        | not null                   |                   
-| `MPAA_rating`    | string        | not null                   |
+| `rating`         | string        | not null                   |
 | `starring_actors`| string        | not null                   |
 | `genres`         | string        | not null                   |
 | `created_at      | datetime      | not null                   |
