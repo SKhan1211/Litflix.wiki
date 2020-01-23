@@ -24,7 +24,7 @@
 | `rating`         | string        | not null                   |
 | `starring_actors`| string        | not null                   |
 | `genres`         | string        | not null                   |
-| `created_at      | datetime      | not null                   |
+| `created_at`     | datetime      | not null                   |
 | `updated_at`     | datetime      | not null                   |
 
 ## `Lists`
