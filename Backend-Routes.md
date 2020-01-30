@@ -17,9 +17,9 @@
 * `GET /api/movies/:id` - get media with the given id
 
 ### `list_videos`
-* `GET /api/users/list_videos` - get user's list of saved media
-* `POST /api/users/list_videos` - add media with the given id (in the body) to the current user's list
-* `DELETE /api/users/list_videos` - delete media with the given id (in the body) from the current user's list 
+* `GET /api/list_movies` - get user's list of saved media
+* `POST /api/list_movies` - add media with the given id (in the body) to the current user's list
+* `DELETE /api/list_movies` - delete media with the given id (in the body) from the current user's list 
 
 ### `genres`
 * `GET /api/genres` - gets all of the genres
