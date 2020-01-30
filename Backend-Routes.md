@@ -16,6 +16,7 @@
 * `GET /api/movies` - get all media
 * `GET /api/movies/:id` - get media with the given id
 * `GET /api/movies/:genres` - gets movies with specified genre wildcard
+* `GET /api/movies/search?q={search_terms}` - gets movies by search terms
 
 ### `list_videos`
 * `GET /api/list_movies` - get user's list of saved media
