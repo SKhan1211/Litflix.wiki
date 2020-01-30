@@ -21,4 +21,4 @@
 ### `list_videos`
 * `GET /api/list_movies` - get user's list of saved media
 * `POST /api/list_movies` - add media with the given id (in the body) to the current user's list
-* `DELETE /api/list_movies` - delete media with the given id (in the body) from the current user's list 
+* `DELETE /api/list_movies/:id` - delete media with the given wildcard id from the current user's list 
