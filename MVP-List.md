@@ -7,13 +7,16 @@ Litflix, a Netflix clone, is a streaming service platform which allows our membe
 * Users can use a demo login to try the site
 * Users can’t use certain features without logging in (displaying videos, searching for videos, etc.)
 
-### 2. A production README
+### 2. Hosting on Heroku
 
-### 3. Hosting on Heroku
-
-### 4. Display Videos
+### 3. Display Videos
 * Logged in users can click on videos to play them
 * Logged in users can hover over certain videos to watch previews
+
+### 4. MyList (CRUD)
+* Logged in users will see a tab called My List in which all of their saved videos will be displayed in
+* Logged in users can hover over a video and click a checkmark to add movies to their list
+* They can also delete movies from their list, both from the My List tab or whenever they see the video displaying anywhere else on the site.
 
 ### 5. Genres
 * When logged in, movies and TV shows will be displayed under specific categories
@@ -23,7 +26,4 @@ Litflix, a Netflix clone, is a streaming service platform which allows our membe
 * Users who are logged in will be able to search by title, people, or genres
 * When users search, they will be able to see a list of videos which match their search. They will also see a list of titles to click so that they can explore titles related to the title that was clicked.
 
-### 7. MyList (CRUD)
-* Logged in users will see a tab called My List in which all of their saved videos will be displayed in
-* Logged in users can hover over a video and click a checkmark to add movies to their list
-* They can also delete movies from their list, both from the My List tab or whenever they see the video displaying anywhere else on the site.
+### 7. A production README
