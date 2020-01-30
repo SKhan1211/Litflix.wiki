@@ -30,7 +30,7 @@
 | `updated_at`     | datetime      | not null                   |
 * index on `genres`
 
-## `Lists`
+## `List_Items`
 | Column Name        | Data type     | Details                    |
 | -------------------|:-------------:| --------------------------:|
 | `id`               | integer       | not null, primary key      |
