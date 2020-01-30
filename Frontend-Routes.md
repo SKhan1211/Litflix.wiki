@@ -12,15 +12,11 @@ The following routes, defined in `App`, will render components between `NavBar` 
 * `/`
   * `Splash`
 * `/login`
-  * `SessionForm`
+  * `LoginForm`
 * `/signup`
-  * `SessionForm`
+  * `SignForm`
 * `/browse`
   * `Media`
-  * `MediaIndex`
-    * `MediaIndexItem`
-* `/browse/genre/shows`
-  * `TVShows`
   * `MediaIndex`
     * `MediaIndexItem`
 * `/browse/genre/movies`
@@ -39,6 +35,6 @@ The following routes, defined in `App`, will render components between `NavBar` 
   * `SearchIndex`
     * `MediaIndexItem`
 * `/logout`
-  * `SignedOut`
+  * `Splash`
 * `/watch/:mediaId`
   * `MediaPlayer`
