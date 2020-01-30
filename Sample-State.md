@@ -77,6 +77,9 @@
   errors: {
     login: ["Invalid username or password"]
   },
-  session: { id: 3 }
+  session: { 
+   id: 3,
+   username: 'username',
+   listMovieIds: [3, 5, 3, 10, 12]
   }
 }
