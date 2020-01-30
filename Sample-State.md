@@ -77,6 +77,6 @@
   errors: {
     login: ["Invalid username or password"]
   },
-  session: { currentUserId: 3 }
+  session: { id: 3 }
   }
 }
