@@ -38,37 +38,6 @@
         starringActors: Shameik Moore, Jake Johnson
         genres: Action & Adventure
       }
-    },
-    genres: {
-      1: {
-        id: 1,
-        name: "Action & Adventures"
-      },
-      2: {
-        id: 2,
-        name: "Dramas"
-      },
-      3: {
-        id: 3,
-        name: "Comedy"
-      }
-    },
-    movieGenres: {
-      1: {
-        id: 1,
-        movieId: 1,
-        genreId: 2
-      },
-      2: {
-        id: 2,
-        movieId: 2,
-        genreId: 1
-      },
-      3: {
-        id: 3,
-        movieId: 3,
-        genreId: 1
-      }
     }
   },
   lists: {
