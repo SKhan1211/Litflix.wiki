@@ -40,37 +40,6 @@
       }
     }
   },
-  lists: {
-    1: {
-      id: 1,
-      userId: 1
-    }
-    2: {
-      id: 2,
-      userId: 2
-    }
-    3: {
-      id: 3,
-      userId: 3
-    }
-  },
-  listItems: {
-    1: {
-      id: 1,
-      listId: 1,
-      movieId: 3
-    },
-    2: {
-      id: 2,
-      listId: 1,
-      movieId: 8
-    },
-    3: {
-      id: 3,
-      listId: 2,
-      movieId: 54
-    }
-  },
   ui: {
     loading: true/false
   },
