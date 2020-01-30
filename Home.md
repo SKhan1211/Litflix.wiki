@@ -7,3 +7,4 @@ Welcome to the Litflix wiki!
 * [Schema](https://github.com/SKhan1211/Netflix-Clone/wiki/Schema)
 * [Sample State](https://github.com/SKhan1211/Netflix-Clone/wiki/Sample-State)
 * [Frontend Routes and Components](https://github.com/SKhan1211/Netflix-Clone/wiki/Frontend-Routes)
+* [Backend Routes](https://github.com/SKhan1211/Netflix-Clone/wiki/Backend-Routes)
