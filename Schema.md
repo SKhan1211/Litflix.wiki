@@ -23,7 +23,7 @@
 | `length`         | string        | not null                   |                   
 | `rating`         | string        | not null                   |
 | `starring_actors`| string        | not null                   |
-| `genres`         | string        | not null, indexed          |
+| `genre `         | string        | not null, indexed          |
 | `created_at`     | datetime      | not null                   |
 | `updated_at`     | datetime      | not null                   |
 * index on `genres`
