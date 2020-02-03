@@ -26,6 +26,7 @@
 | `genre `         | string        | not null, indexed          |
 | `created_at`     | datetime      | not null                   |
 | `updated_at`     | datetime      | not null                   |
+* index on `title`
 * index on `genres`
 
 ## `List_Items`
