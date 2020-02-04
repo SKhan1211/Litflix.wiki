@@ -19,7 +19,7 @@ Litflix, a Netflix clone, is a streaming service platform which allows our membe
 
 ### 5. Genres
 * When logged in, movies will be displayed under specific categories
-* When a logged in user clicks the Movies tab, a sticky genre bar will be displayed. When clicked it will show a list of genres for that section
+* When a logged in user clicks the Movies tab, movies will be displayed under genres.
 
 ### 6. Search
 * Users who are logged in will be able to search by title, people, or genres
