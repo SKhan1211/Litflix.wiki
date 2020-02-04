@@ -5,6 +5,8 @@ Litflix, a Netflix clone, is a streaming service platform which allows our membe
 ### 1. New account creation, login, and guest/demo login
 * Users can sign up, sign in, and sign out
 * Users can’t use certain features without logging in (displaying videos, searching for videos, etc.)
+* Users can type a username they'd like to create on the main page and it will persist to the sign up page.
+* Errors will be shown if a password is too short, a username is already taken, or a username/password combination doesn't match
 
 ### 2. Hosting on Heroku
 
